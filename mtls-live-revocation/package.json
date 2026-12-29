@@ -1,0 +1,7 @@
+{
+  "name": "mtls-live-revocation",
+  "description": "Exercise request-level policy changes on a real keep-alive mTLS session.",
+  "private": true,
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test test.mjs", "demo": "node demo.mjs" }
+}
